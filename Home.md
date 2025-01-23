@@ -1,5 +1,7 @@
 Welcome to the Java-Ka-Dhaba wiki!
-The "Java Ka Dhaba" project is a simple Java-based program that simulates a dining experience using loops. The program allows customers to place dine-in orders by selecting items from a menu. Key features include:
+The "Java Ka Dhaba" project is a simple Java-based program that simulates a dining experience using loops. The program allows customers to place dine-in orders by selecting items from a menu. 
+
+Key features include:
 
 Menu Display: The program shows a list of food items with prices.
 Order Selection: Customers can select multiple items using a loop.
